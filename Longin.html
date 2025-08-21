@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestión de Estudiantes</title>
+  <link rel="stylesheet" href="visual.css">
+</head>
+<body>
+ 
+  <div class="login-box" id="loginBox">
+    <h2>Login</h2>
+    <input type="text" id="usuario" placeholder="Usuario">
+    <input type="password" id="password" placeholder="Contraseña">
+    <button onclick="login()">Ingresar</button>
+    <p id="mensaje" class="mensaje"></p>
+  </div>
+
+  
+  <div class="form-box" id="formBox" style="display:none;">
+    <h2>Registro de Estudiantes</h2>
+    <input type="text" id="nombre" placeholder="Nombre del estudiante">
+    <input type="text" id="asignatura" placeholder="Asignatura">
+    <button onclick="registrar()">Registrar</button>
+    <h3> Lista de registros:</h3>
+    <ul id="lista"></ul>
+  </div>
+
+  <script src="kkk.js"></script>
+</body>
+</html>
